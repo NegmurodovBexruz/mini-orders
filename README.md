@@ -151,7 +151,7 @@ The dashboard displays:
 
 ---
 
-### 5. Supabase returning empty data
+### 4. Supabase returning empty data
 
 **Issue:** Dashboard showed 0 orders
 **Solution:** Fixed access by using proper key / adjusting RLS
